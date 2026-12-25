@@ -11,8 +11,8 @@ FerroMicro is building a modern, crash-free semiconductor design suite written i
 | Tool | Focus | Status | Compatibility |
 | :--- | :--- | :--- | :--- |
 | **[FerroSchem](https://github.com/ferromicro/ferroschem)** | Schematic capture & netlisting | In Active Development (M1 Complete) | Native `.fsch`/`.fsym`, xschem (`.sch`/`.sym`), SPICE, Verilog |
-| **[FerroLayout](https://github.com/ferromicro/ferrolayout)** | Physical IC layout & verification | Planned | Magic (real-time DRC) + KLayout (GDSII/OASIS) |
-| **FerroSignal** | Waveform viewer | Roadmap | VCD, FST, raw SPICE data |
+| **[FerroLayout](https://github.com/ferromicro/ferrolayout)** | IC layout editing & verification | In Active Development, built into FerroSchem | GDSII, Magic, LEF/DEF; DRC and LVS with Magic, KLayout and Netgen |
+| **FerroSignal** | Waveform viewer | In Active Development, built into FerroSchem | VCD, FST, raw SPICE data |
 
 ---
 
