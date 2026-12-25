@@ -1,8 +1,8 @@
-# FerroEDA
+# FerroMicro
 
 > **Pure-Rust, memory-safe, web-ready Electronic Design Automation (EDA) for open-source silicon.**
 
-FerroEDA is building a modern, crash-free semiconductor design suite written in 100% pure Rust. Our tools are designed for high performance, modern GPU-accelerated rendering, first-class WebAssembly support, and an AI-native command architecture.
+FerroMicro is building a modern, crash-free semiconductor design suite written in 100% pure Rust. Our tools are designed for high performance, modern GPU-accelerated rendering, first-class WebAssembly support, and an AI-native command architecture.
 
 ---
 
@@ -10,9 +10,9 @@ FerroEDA is building a modern, crash-free semiconductor design suite written in 
 
 | Tool | Focus | Status | Compatibility |
 | :--- | :--- | :--- | :--- |
-| **[FerroSchem](https://github.com/ferro-eda/ferroschem)** | Schematic capture & netlisting | In Active Development (M1 Complete) | Native `.fsch`/`.fsym`, xschem (`.sch`/`.sym`), SPICE, Verilog |
-| **[FerroLayout](https://github.com/ferro-eda/ferrolayout)** | Physical IC layout & verification | Planned | Magic (real-time DRC) + KLayout (GDSII/OASIS) |
-| **FerroWave** | Waveform viewer | Roadmap | VCD, FST, raw SPICE data |
+| **[FerroSchem](https://github.com/ferromicro/ferroschem)** | Schematic capture & netlisting | In Active Development (M1 Complete) | Native `.fsch`/`.fsym`, xschem (`.sch`/`.sym`), SPICE, Verilog |
+| **[FerroLayout](https://github.com/ferromicro/ferrolayout)** | Physical IC layout & verification | Planned | Magic (real-time DRC) + KLayout (GDSII/OASIS) |
+| **FerroSignal** | Waveform viewer | Roadmap | VCD, FST, raw SPICE data |
 
 ---
 
@@ -27,6 +27,6 @@ FerroEDA is building a modern, crash-free semiconductor design suite written in 
 
 ## License & Brand
 
-All core FerroEDA tools are open-source under [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html), supplemented by GNU GPLv3 Section 7 attribution, modified-fork marking, and trademark terms ([`NOTICE`](https://github.com/ferro-eda/.github/blob/main/NOTICE)).
+All core FerroMicro tools are open-source under [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html), supplemented by GNU GPLv3 Section 7 attribution, modified-fork marking, and trademark terms ([`NOTICE`](https://github.com/ferromicro/.github/blob/main/NOTICE)).
 
-The **FerroEDA**, **FerroSchem**, **FerroLayout**, and **FerroWave** names, `ferroeda.org` domain, logos, and official brand assets are reserved brand marks — see our [Brand & Trademark Policy](https://github.com/ferro-eda/.github/blob/main/TRADEMARK.md).
+The **FerroMicro**, **FerroSchem**, **FerroLayout**, and **FerroSignal** names, `ferromicro.org` domain, logos, and official brand assets are reserved brand marks — see our [Brand & Trademark Policy](https://github.com/ferromicro/.github/blob/main/TRADEMARK.md).
