@@ -1,8 +1,8 @@
-# FerroMicro
+# LunarEDA
 
 > **Pure-Rust, memory-safe, web-ready Electronic Design Automation (EDA) for open-source silicon.**
 
-FerroMicro is building a modern, crash-free semiconductor design suite written in 100% pure Rust. Our tools are designed for high performance, modern GPU-accelerated rendering, first-class WebAssembly support, and an AI-native command architecture.
+LunarEDA is building a modern, crash-free semiconductor design suite written in 100% pure Rust. Our tools are designed for high performance, modern GPU-accelerated rendering, first-class WebAssembly support, and an AI-native command architecture.
 
 ---
 
@@ -10,9 +10,9 @@ FerroMicro is building a modern, crash-free semiconductor design suite written i
 
 | Tool | Focus | Status | Compatibility |
 | :--- | :--- | :--- | :--- |
-| **[FerroSchem](https://github.com/ferromicro/ferroschem)** | Schematic capture & netlisting | In Active Development (M1 Complete) | Native `.fsch`/`.fsym`, xschem (`.sch`/`.sym`), SPICE, Verilog |
-| **[FerroLayout](https://github.com/ferromicro/ferrolayout)** | IC layout editing & verification | In Active Development, built into FerroSchem | GDSII, Magic, LEF/DEF; DRC and LVS with Magic, KLayout and Netgen |
-| **FerroSignal** | Waveform viewer | In Active Development, built into FerroSchem | VCD, FST, raw SPICE data |
+| **[LunarSchem](https://github.com/lunareda/lunarschem)** | Schematic capture & netlisting | In Active Development (M1 Complete) | Native `.lsch`/`.lsym`, xschem (`.sch`/`.sym`), SPICE, Verilog |
+| **[LunarLayout](https://github.com/lunareda/lunarlayout)** | IC layout editing & verification | In Active Development, built into LunarSchem | GDSII, Magic, LEF/DEF; DRC and LVS with Magic, KLayout and Netgen |
+| **LunarWave** | Waveform viewer | In Active Development, built into LunarSchem | VCD, FST, raw SPICE data |
 
 ---
 
@@ -27,6 +27,6 @@ FerroMicro is building a modern, crash-free semiconductor design suite written i
 
 ## License & Brand
 
-All core FerroMicro tools are open-source under [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html), supplemented by GNU GPLv3 Section 7 attribution, modified-fork marking, and trademark terms ([`NOTICE`](https://github.com/ferromicro/.github/blob/main/NOTICE)).
+All core LunarEDA tools are open-source under [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html), supplemented by GNU GPLv3 Section 7 attribution, modified-fork marking, and trademark terms ([`NOTICE`](https://github.com/lunareda/.github/blob/main/NOTICE)).
 
-The **FerroMicro**, **FerroSchem**, **FerroLayout**, and **FerroSignal** names, `ferromicro.org` domain, logos, and official brand assets are reserved brand marks — see our [Brand & Trademark Policy](https://github.com/ferromicro/.github/blob/main/TRADEMARK.md).
+The **LunarEDA**, **LunarSchem**, **LunarLayout**, and **LunarWave** names, `lunareda.org` domain, logos, and official brand assets are reserved brand marks — see our [Brand & Trademark Policy](https://github.com/lunareda/.github/blob/main/TRADEMARK.md).

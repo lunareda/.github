@@ -1,17 +1,17 @@
-FerroMicro Suite
-Copyright (C) 2026 FerroMicro Contributors
+LunarEDA Suite
+Copyright (C) 2026 LunarEDA Contributors
 
-Core FerroMicro tools and repositories are licensed under the GNU General Public License, Version 3.0
+Core LunarEDA tools and repositories are licensed under the GNU General Public License, Version 3.0
 or later (`GPL-3.0-or-later`).
 
 ## Additional Terms under GNU GPLv3 Section 7
 
 In accordance with Section 7 of the GNU General Public License, Version 3.0, the following
 additional terms supplement the terms of that license for software and documentation published under
-the FerroMicro organization:
+the LunarEDA organization:
 
 1. **Warranty & Liability Disclaimer (Section 7(a)):**
-   As stated in Sections 15 and 16 of the GNU GPLv3, FerroMicro software is provided "AS IS" without
+   As stated in Sections 15 and 16 of the GNU GPLv3, LunarEDA software is provided "AS IS" without
    warranty of any kind. Circuit schematics, symbol geometries, IC layouts, DRC/LVS outputs,
    netlists, simulation setups, and AI-assisted edits can contain errors and must be independently
    verified by a qualified engineer before any fabrication, tapeout, manufacturing, hardware, or
@@ -22,29 +22,29 @@ the FerroMicro organization:
    repository `NOTICE` files, and `ATTRIBUTION.md`. Interactive user interfaces (`About` dialogs)
    and CLI `--version` / legal notices must retain Appropriate Legal Notices required by GPLv3
    Section 5(d), and modified forks must display a clear attribution such as:
-   `"Based on FerroMicro / <Project> (https://github.com/ferromicro)"`.
+   `"Based on LunarEDA / <Project> (https://github.com/lunareda)"`.
 
 3. **Marking of Modified Versions & Origin (Section 7(c)):**
    Any modified version or fork conveyed or made available to others must be marked in a reasonable
-   and prominent way as different from the official FerroMicro release (for example, by changing the
+   and prominent way as different from the official LunarEDA release (for example, by changing the
    application name, version identifier, and release notes), so recipients are not misled into
-   believing a modified version is an official release from FerroMicro.
+   believing a modified version is an official release from LunarEDA.
 
 4. **No Endorsement or Publicity Use (Section 7(d)):**
-   Neither `FerroMicro`, `FerroSchem`, `FerroLayout`, `FerroSignal`, nor the names of any FerroMicro
+   Neither `LunarEDA`, `LunarSchem`, `LunarLayout`, `LunarWave`, nor the names of any LunarEDA
    maintainers or contributors may be used to endorse or promote products, forks, or services derived
    from this software without prior written permission.
 
 5. **Reservation of Trademark & Brand Rights (Section 7(e)):**
    The source code license does not grant any rights under trademark law to use the trade names,
-   trademarks, service marks, domains (`ferromicro.org`), logos, wordmarks, or application icons of
-   `FerroMicro`, `FerroSchem`, `FerroLayout`, or `FerroSignal` (including assets placed under
+   trademarks, service marks, domains (`lunareda.org`), logos, wordmarks, or application icons of
+   `LunarEDA`, `LunarSchem`, `LunarLayout`, or `LunarWave` (including assets placed under
    `assets/branding/`). See `TRADEMARK.md` for details on allowed nominative use and mandatory fork
    rebranding.
 
 ## Independence & Compatibility Disclaimer
 
-FerroMicro repositories are independent open-source projects and are not affiliated with, sponsored
+LunarEDA repositories are independent open-source projects and are not affiliated with, sponsored
 by, or endorsed by external EDA or CAD tool authors or commercial vendors. References to external
 formats or tools (such as `.sch`/`.sym`, SPICE, Verilog, GDSII, or OASIS compatibility) are purely
 nominative.
