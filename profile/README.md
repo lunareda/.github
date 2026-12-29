@@ -38,8 +38,8 @@ once.
 - **New here?** [Draw and simulate your first schematic](https://docs.lunareda.org/start/first-schematic/).
 - **Want the whole path?** The [mixed-signal tutorial](https://docs.lunareda.org/start/mixed-led-driver/) puts Verilog and
   transistors in one chip, simulates both and checks the layout.
-- **Learning from finished designs?** [Eight of them](https://github.com/lunareda/lunarschem-examples), from a small
-  Verilog block to a buck converter. Six are on SKY130; the other two need no PDK.
+- **Learning from finished designs?** [The examples](https://github.com/lunareda/lunarschem-examples) go from a small
+  Verilog block to a buck converter. Most use SKY130; a few need no PDK.
 - **Coming from xschem?** LunarSchem opens and saves `.sch` and `.sym` files. When it does not find the symbol of a
   part, it tells you which one.
 
